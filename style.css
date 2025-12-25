@@ -167,3 +167,101 @@ color: #fff;
     height: 100%;
     object-fit: cover;
  }
+
+
+ /* ========================= */
+/* 📱 MOBILE VIEW FIX */
+/* ========================= */
+
+@media (max-width: 768px) {
+
+  #workingarea {
+    width: 90%;
+    height: auto;
+  }
+
+  /* NAV */
+  #nav {
+    padding: 20px 0;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  #nleft, #nright {
+    gap: 20px;
+  }
+
+  #nleft a,
+  #nright a {
+    font-size: 14px;
+  }
+
+  /* HERO */
+  #hero {
+    position: relative;
+    top: auto;
+    transform: none;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 30px;
+    margin-top: 40px;
+  }
+
+  #heroleft {
+    width: 100%;
+  }
+
+  #heroright {
+    width: 100%;
+    align-items: flex-start;
+    text-align: left;
+  }
+
+  /* HERO TEXT */
+  #heroleft .elem {
+    height: 16vw;
+  }
+
+  #heroleft .elem h1 {
+    font-size: 16vw;
+    line-height: 1;
+  }
+
+  #heroleft button {
+    font-size: 22px;
+    padding: 10px 25px;
+    margin-top: 20px;
+  }
+
+  /* RIGHT SIDE */
+  #heroright p {
+    font-size: 14px;
+    text-align: left;
+    margin-bottom: 15px;
+  }
+
+  #heroright #imagediv {
+    width: 100%;
+    height: 200px;
+  }
+
+  #heroright p:nth-child(3) {
+    margin-bottom: 30px;
+  }
+}
+
+/* EXTRA SMALL DEVICES */
+@media (max-width: 480px) {
+
+  #heroleft .elem {
+    height: 20vw;
+  }
+
+  #heroleft .elem h1 {
+    font-size: 18vw;
+  }
+
+  #nav img {
+    height: 45px;
+  }
+}
